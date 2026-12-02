@@ -7,3 +7,21 @@
   box-sizing: border-box;
 
   }
+
+ header{
+    background-color: #303030 ;
+    padding:10px 35px ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .lupa{
+
+    width:25px
+  }
+
+  .logo{
+
+    width: 100px;
+  }
