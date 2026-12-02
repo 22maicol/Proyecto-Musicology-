@@ -24,4 +24,30 @@
   .logo{
 
     width: 100px;
+  } 
+
+  /*ACTIVAD 3*/
+
+  .hero{
+    background-image: url(../assets/images/background.png);
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 50px 60px;
+
+  }
+
+  .hero-content{
+
+    max-width: 500px;
+  }
+
+  
+  button{
+
+    background-color:#ff6309 ;
   }
